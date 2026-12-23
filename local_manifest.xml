@@ -23,6 +23,7 @@
 
     <!-- extra packages -->
     <project path="packages/apps/FastCharge" name="packages_apps_FastCharge" remote="XiaomiCreek" revision="cnb" />
+    <project path="packages/apps/DolbyAtmos" name="packages_apps_DolbyAtmos" remote="XiaomiCreek" revision="cnb" />
     
     <!-- Hardware -->
     <project path="hardware/xiaomi" name="hardware_xiaomi" remote="XiaomiCreek" revision="bka-no-dolby" />
