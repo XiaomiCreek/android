@@ -26,13 +26,13 @@
     <project path="packages/apps/DolbyAtmos" name="packages_apps_DolbyAtmos" remote="XiaomiCreek" revision="cnb" />
     
     <!-- Hardware -->
-    <project path="hardware/xiaomi" name="hardware_xiaomi" remote="XiaomiCreek" revision="bka-no-dolby" />
+    <project path="hardware/xiaomi" name="hardware_xiaomi" remote="XiaomiCreek" revision="cnb-q2-no-dolby" />
     <project path="hardware/qcom-caf/sm6225/audio/agm" name="hardware_qcom-caf_sm6225_audio_agm" remote="XiaomiCreek" revision="16-qpr2" />
     <project path="hardware/qcom-caf/sm6225/audio/pal" name="hardware_qcom-caf_sm6225_audio_pal" remote="XiaomiCreek" revision="16-qpr2" />
-    <project path="hardware/qcom-caf/sm6225/data-ipa-cfg-mgr" name="hardware_qcom-caf_sm6225_data-ipa-cfg-mgr" remote="XiaomiCreek" revision="16-qpr2" />
+    <project path="hardware/qcom-caf/sm6225/data-ipa-cfg-mgr" name="hardware_qcom-caf_sm6225_data-ipa-cfg-mgr" remote="XiaomiCreek" revision="cnb-q2" />
     <project path="hardware/qcom-caf/sm6225/dataipa" name="hardware_qcom-caf_sm6225_dataipa" remote="XiaomiCreek" revision="16-qpr2" />
-    <project path="hardware/qcom-caf/sm6225/display" name="hardware_qcom_display" remote="XiaomiCreek" revision="lineage-23.2-caf-sm6225" />
+    <project path="hardware/qcom-caf/sm6225/display" name="hardware_qcom_display" remote="XiaomiCreek" revision="cnb-q2" />
     <project path="hardware/qcom-caf/sm6225/media" name="android_hardware_qcom-caf_sm6225_media" remote="XiaomiCreek" revision="sixteen" />
-    <project path="hardware/qcom-caf/sm6225/audio/primary-hal" name="hardware_qcom-caf_sm6225_audio_primary-hal" remote="XiaomiCreek" revision="16-qpr2" />
+    <project path="hardware/qcom-caf/sm6225/audio/primary-hal" name="hardware_qcom-caf_sm6225_audio_primary-hal" remote="XiaomiCreek" revision="cnb-q2" />
     
 </manifest>
